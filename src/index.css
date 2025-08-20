@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  max-width: 1200px;
+  margin: 1.5rem auto;
+  background-image: linear-gradient(
+    50deg,
+    #fff5,
+    lightblue,
+    rgba(238, 130, 238, 0.6)
+  );
+  min-height: calc(100vh - 48px);
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0.592);
+  padding: 0.4rem 0.4rem;
+  border-radius: 50%;
+}
+
+.container {
+  margin-top: 2rem;
+}
+
+.card-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(250px, 1fr)
+  );
+  justify-items: center;
+  gap: 1rem;
+}
+
+.card-container .Card-img {
+  width: 100%;
+}
+
+.card-container img {
+  width: 100%;
+  filter: drop-shadow(0px 50px 20px rgba(0, 0, 0, 0.456));
+}
+
+.Card-card {
+  background-color: #fff;
+  padding: 2rem 0.5rem;
+  border-radius: 0.5rem;
+  max-width: 300px;
+}
+
+.Card-content {
+  padding: 0 1rem;
+}
+
+.Card-content h2 {
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.details {
+  justify-content: space-between;
+}
+
+.details .price {
+  font-weight: bold;
+}
+
+.details button {
+  padding: 0.5rem 0.4rem;
+  background-color: rgba(238, 130, 238, 0.348);
+  font-weight: 500;
+  border: none;
+  outline: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+}
+
+.cart-cnt {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background-color: red;
+  border-radius: 50%;
+  bottom: -10%;
+  left: 5%;
+  color: white;
+  font-size: 0.6rem;
+}
+
+.sidebar {
+  color: #1f2937;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 16rem;
+  transition: all 300ms ease-in-out;
+  min-height: 100vh;
+  padding-right: 0.5rem;
+}
+
+.cart-details {
+  height: 75px;
+  margin: 1rem 0;
+  padding: 0 0.5rem;
+  background-color: #fff5;
+  border-radius: 0 1rem 1rem 0;
+}
+
+.cart-details img {
+  width: 25%;
+}
+
+.cart-details .title {
+  color: black;
+}
+
+@media screen and (max-width: 1200px) {
+  header {
+    width: 90%;
+    margin: auto;
+  }
+
+  .card-container {
+    width: 90%;
+    margin: 1.5rem auto;
+  }
+
+  .container {
+    margin-top: 0.5rem;
+  }
+}
